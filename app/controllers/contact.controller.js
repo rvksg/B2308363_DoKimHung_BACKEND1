@@ -1,5 +1,5 @@
 exports.create = (req, res) => {
-    res.send({ messsage: "create handler" });
+    res.send({ message: "create handler" });
 };
 
 exports.findAll = (req, res) => {
@@ -16,6 +16,10 @@ exports.update = (req, res) => {
 
 exports.deleteAll = (req, res) => {
     res.send({ message: "deleteAll handler"});
+};
+
+exports.delete = (req, res) => {
+    res.send({ message: "delete handler" });
 };
 
 exports.findAllFavorite = (req, res) => {
